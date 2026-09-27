@@ -8,6 +8,26 @@ __pycache__/
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
+.cache/
+.tox/
+.nox/
+.coverage
+coverage.xml
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Local datasets and trained model binaries
+*.joblib
+*.pkl
+*.pickle
+*.sav
+*.onnx
+*.h5
+*.keras
+*.pt
+*.pth
 
 data/*
 !data/.gitkeep
@@ -17,7 +37,17 @@ data/*
 .vscode/
 .idea/
 .DS_Store
+._*
 Thumbs.db
 
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Logs, temporary files, and editor backups
 *.log
 *.tmp
+*.swp
+*.swo
+*~

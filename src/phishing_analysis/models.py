@@ -27,13 +27,13 @@ def build_random_forest() -> RandomForestClassifier:
     )
 
 
-def build_models() -> OrderedDict:
+def build_models(*, include_baseline: bool = True) -> OrderedDict:
     """Retorna instâncias novas dos sete modelos, em ordem estável."""
-    return OrderedDict(
+    models = OrderedDict(
         {
-            "Baseline ingênua": DummyClassifier(strategy="prior"),
+            "Naive baseline": DummyClassifier(strategy="prior"),
             "Gaussian Naive Bayes": GaussianNB(),
-            "Regressão Logística": Pipeline(
+            "Logistic Regression": Pipeline(
                 [
                     ("scaler", StandardScaler()),
                     (
@@ -45,7 +45,7 @@ def build_models() -> OrderedDict:
                     ),
                 ]
             ),
-            "Árvore de Decisão": DecisionTreeClassifier(
+            "Decision Tree": DecisionTreeClassifier(
                 random_state=RANDOM_STATE,
                 min_samples_leaf=2,
             ),
@@ -65,3 +65,6 @@ def build_models() -> OrderedDict:
             ),
         }
     )
+    if not include_baseline:
+        models.pop("Naive baseline")
+    return models

@@ -6,6 +6,7 @@ import unicodedata
 import numpy as np
 import pandas as pd
 from sklearn.metrics import (
+    average_precision_score,
     accuracy_score,
     confusion_matrix,
     f1_score,
@@ -32,6 +33,8 @@ def classification_metrics(
 ) -> dict[str, float]:
     """Calcula métricas com phishing (label 0) como classe positiva."""
     binary_true = (np.asarray(y_true) == PHISHING_LABEL).astype(int)
+    matrix = confusion_matrix(y_true, y_pred, labels=[0, 1])
+    legitimate_total = matrix[1].sum()
     return {
         "accuracy": accuracy_score(y_true, y_pred),
         "precision_phishing": precision_score(
@@ -45,6 +48,14 @@ def classification_metrics(
         ),
         "roc_auc_phishing": roc_auc_score(
             binary_true, probability_phishing
+        ),
+        "average_precision_phishing": average_precision_score(
+            binary_true, probability_phishing
+        ),
+        "specificity": (
+            float(matrix[1, 1] / legitimate_total)
+            if legitimate_total
+            else 0.0
         ),
     }
 

@@ -1,0 +1,8 @@
+indicator,value
+records,235795
+columns,56
+numeric_features,50
+missing_values,0
+duplicated_rows,0
+phishing_records,100945
+legitimate_records,134850

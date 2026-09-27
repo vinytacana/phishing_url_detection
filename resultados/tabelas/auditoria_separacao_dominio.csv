@@ -1,0 +1,11 @@
+indicator,value
+development_records,189074
+test_records,46721
+shared_domains,0
+shared_urls,0
+development_domains,176068
+test_domains,44018
+development_phishing,81147
+development_legitimate,107927
+test_phishing,19798
+test_legitimate,26923

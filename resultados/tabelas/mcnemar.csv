@@ -1,0 +1,4 @@
+model_a,model_b,both_correct,b_a_correct_b_wrong,c_a_wrong_b_correct,both_wrong,statistic,p_value,method
+Random Forest,HistGradientBoosting,47153,2,0,4,not_applicable,0.5000000000,exact_binomial_two_sided
+Random Forest,Extra Trees,47149,6,0,4,not_applicable,0.0312500000,exact_binomial_two_sided
+Random Forest,Decision Tree,47150,5,1,3,not_applicable,0.2187500000,exact_binomial_two_sided

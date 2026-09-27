@@ -1,0 +1,27 @@
+{
+  "dataset_path": "data/PhiUSIIL_Phishing_URL_Dataset.csv",
+  "dataset_sha256": "a236549cd369cd80bd478ff8e1779cbf44c58d5c3f79f7a51a1adbed7d06d1c6",
+  "dependencies": {
+    "matplotlib": "3.11.2",
+    "numpy": "2.5.3",
+    "pandas": "3.0.6",
+    "scikit-learn": "1.9.1"
+  },
+  "experiment": "domain_holdout",
+  "generated_at_utc": "2026-09-27T16:58:28.401011+00:00",
+  "git_commit": "5e77dd9dfde89699b5e8d58a7c48f5297850cb18",
+  "positive_class": {
+    "label": 0,
+    "name": "phishing"
+  },
+  "python": "3.14.7",
+  "random_state": 42,
+  "selected_features": [
+    "URLSimilarityIndex",
+    "LineOfCode",
+    "NoOfExternalRef",
+    "NoOfImage",
+    "NoOfSelfRef"
+  ],
+  "shared_domains": 0
+}
