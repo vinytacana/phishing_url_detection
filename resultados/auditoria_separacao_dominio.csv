@@ -1,0 +1,9 @@
+indicador,valor
+registros_treino,189074
+registros_teste,46721
+phishing_treino,81147
+phishing_teste,19798
+legitimo_treino,107927
+legitimo_teste,26923
+dominios_compartilhados,0
+urls_compartilhadas,0
